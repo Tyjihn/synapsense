@@ -4,6 +4,8 @@ A wrist-worn seizure alert prototype for the XIAO nRF52840 Sense. It uses FFT an
 
 **Educational prototype, not a medical device.** Tested only with simulated motion, not real seizures.
 
+🔗 **View project page:** [tyjihn.github.io/synapsense.html](https://tyjihn.github.io/synapsense.html)
+
 The project follows the course FFT and BLE quick-start guide. It uses the XIAO Sense board definition, arduinoFFT, and the Bluefruit library included with the board core.
 
 ## Run it
